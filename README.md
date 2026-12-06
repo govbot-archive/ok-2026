@@ -18,15 +18,15 @@ is locked read-only.
 | Every jurisdiction and repo | [catalog.json](https://chihacknight.github.io/govbot/catalog.json) · [llms.txt](https://chihacknight.github.io/govbot/llms.txt) |
 | Where this copy came from | [PROVENANCE.md](PROVENANCE.md) |
 
+## Known gaps
+- Some bills that OpenStates stopped returning partway through the session are included here, copied from the July 2026 archive ([govbot-history/ok-legislation](https://github.com/govbot-history/ok-legislation)). Each one stops where OpenStates dropped it: anything that happened to it later is missing.
+
 ## Layout
 `country:us/state:ok/sessions/2026/bills/{bill id}/`
 - `metadata.json`: the bill (title, sponsors, actions, versions, sources)
 - `action_logs.jsonl`: one line per action. `first_seen` is the date of the first scrape that had it.
 - `vote_event_logs.jsonl`: one line per roll call. A vote can appear more than once; the last line per `id` is the current one.
 - `files/`: bill text (PDFs and web pages) and its extracted text, for the bills that have them
-
-## Known gaps
-- Some bills that OpenStates stopped returning partway through the session are included here, copied from the July 2026 archive ([govbot-history/ok-legislation](https://github.com/govbot-history/ok-legislation)). Each one stops where OpenStates dropped it: anything that happened to it later is missing.
 
 ## Licence
 Data: CC BY 4.0. Credit "Govbot (Chi Hack Night)".
